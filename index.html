@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head><title>Twitch Auth Redirect</title></head>
+<body>
+<script>
+  var h = window.location.hash;
+  if (h) { window.location.replace('robintest://twitchcallback' + h); }
+</script>
+<p>Redirecting back to app...</p>
+</body>
+</html>
